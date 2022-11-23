@@ -1,8 +1,8 @@
-Mijn bouwfase begon met het forken van de GitHub Repository vanuit school. 
+Ik wist eigenlijk al heel snel met welk idee ik door wilde gaan. Ik vroeg ook aan Roelie welke het beste bij me paste en ze zei ook dat het het boulderen is. Ook omdat het een uniek idee is. 
 
-## Week 1
-Ik begon met het volgen van de instructions op de GitHub van de school. Hier ben ik stap voor stap doorheen gegaan en heb ik ook gekeken wat nu de deeltaken zijn. Eenmaal gelezen ben ik begonnen met het veranderen van de profielfoto. Ik heb mijn eigen profielfoto toegevoegd en de naam naar mijn naam veranderd. Het gaat natuurlijk om mijn visitekaartje.
+## Definitief idee
+Ik heb een nieuwe A3 vel gepakt en ben gaan kijken op Google hoe ik een boulder muur zou moeten tekenen. Een boulder muur heeft dieptes wat het ook moeilijker maakt, dus ik had een voorbeeld nodig. Eenmaal een voorbeeld gevonden, ben ik begonnen met het schetsen van alleen de muur. Hier was ik wel een tijdje mee bezig.
 
-De simpele dingen eenmaal veranderd, ben ik aan de slag gegaan met het veranderen van de achtergrond kleur en de kleuren van de tekst. Dit is soepel verlopen. Uiteindelijk nadat ik een definitieve schets heb gemaakt van mijn ontwerp, heb ik een kopie gemaakt van mijn project en ben ik vanuit de kopie, aan de slag gegaan met mijn uiteindelijke design. 
+Nadat ik de muur had afgemaakt, ben ik gaan kijken waar ik de informatie die ik heb opgeschreven, wil gaan plaatsen. Nadat ik dit had verdeeld op de muur, ben ik de boulder stenen gaan tekenen om de teksten heen. Ik heb alle informatie kunnen verwerken in mijn idee en vind ook dat het er goed uit ziet. Helemaal onderaan, bij de val mat, staan mijn valkuilen, en de rest spreekt voor zich. Hieronder is mijn definitief ontwerp:
 
-Ik heb een achtergrond foto kunnen gebruiken van één van mijn foto's (fotografie is een hobby van me) en een knop toegevoegd zodat de gebruiker meer informatie over mij te weten kan komen. De knop werkt nog niet. 
+![Praatplaat](https://user-images.githubusercontent.com/112861033/203585832-8ce8c146-c064-4c64-8123-b69bd0085d4c.jpeg)
