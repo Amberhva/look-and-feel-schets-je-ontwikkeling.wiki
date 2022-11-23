@@ -8,4 +8,4 @@ Neem eens een kijkje door mijn wiki:
 * 🎮  [Testen]()
 
 Neem eens een kijkje door de applicatie:
-* 💻 [Code]()
+* 💻 [Schetsen]()
