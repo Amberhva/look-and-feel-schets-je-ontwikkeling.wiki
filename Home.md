@@ -3,7 +3,7 @@ Neem eens een kijkje door mijn wiki:
 * 📄  [Debriefing](https://github.com/Amberhva/look-and-feel-schets-je-ontwikkeling/wiki/%F0%9F%93%84-Debriefing)
 * 🔍  [Analyseren](https://github.com/Amberhva/look-and-feel-schets-je-ontwikkeling/wiki/%F0%9F%94%8D-Analyseren)
 * ✏️  [Ontwerpen]()
-* 🔨  [Bouwen]()
+* 🔨  [Convegeren](https://github.com/Amberhva/look-and-feel-schets-je-ontwikkeling/wiki/%F0%9F%94%A8-Een-idee-uitwerken-(convergeren))
 * 📑  [Integreren]()
 * 🎮  [Testen]()
 
